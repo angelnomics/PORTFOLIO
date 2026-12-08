@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name| Computer Science Student</title>
+  <meta name="description" content="Portfolio of Your Name, a computer science student building web apps, tools and algorithms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Home">YN<span>.dev</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Switch to dark mode">Dark</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="hero-kicker">Computer Science student, 3rd year</p>
+        <h1>I turn messy problems into code that runs.</h1>
+        <p class="hero-lead">
+          Hi, I'm NICHOLAS MUKABI OCHANDA. I build web apps, small tools and algorithm
+          visualizers, and I'm looking for an internship in software engineering.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn" href="resume.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <figure class="sorter" aria-label="Sorting algorithm visualizer">
+        <div class="sorter-bars" id="bars" role="img" aria-label="Bars being sorted"></div>
+        <figcaption class="sorter-controls">
+          <select id="algo" aria-label="Choose algorithm">
+            <option value="bubble">Bubble sort</option>
+            <option value="insertion">Insertion sort</option>
+            <option value="selection">Selection sort</option>
+          </select>
+          <button class="btn btn-small btn-primary" id="sortBtn">Sort</button>
+          <button class="btn btn-small" id="shuffleBtn">Shuffle</button>
+          <span class="sorter-stats" id="stats" aria-live="polite">Swaps: 0</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="prose">
+          <p>
+            I'm a computer science student at Your University. I like the moment
+            when a tangled idea becomes a clean function, and I'm happiest when
+            I'm building something other people can use.
+          </p>
+          <p>
+            Outside class I contribute to open-source projects, mentor first-year
+            students in the coding club and solve problems on LeetCode.
+          </p>
+        </div>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
+          <div><dt>Studying</dt><dd>BSc Computer Science</dd></div>
+          <div><dt>Focus</dt><dd>Web development, algorithms, security</dd></div>
+          <div><dt>Status</dt><dd>Open to internships</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="web">Web</button>
+        <button class="chip" data-filter="python">Python</button>
+        <button class="chip" data-filter="security">Security</button>
+      </div>
+
+      <div class="project-list" id="projectList">
+        <article class="project" data-tags="web">
+          <div class="project-head">
+            <h3>Campus Marketplace</h3>
+            <span class="tag">HTML · CSS · JavaScript · PHP</span>
+          </div>
+          <p>A marketplace where students list and buy second-hand books. Includes search, user accounts and an admin panel.</p>
+          <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+        </article>
+
+        <article class="project" data-tags="python">
+          <div class="project-head">
+            <h3>Study Planner CLI</h3>
+            <span class="tag">Python · SQLite</span>
+          </div>
+          <p>A command-line tool that turns exam dates and topics into a daily revision schedule and tracks progress.</p>
+          <div class="links"><a href="#">Source code</a></div>
+        </article>
+
+        <article class="project" data-tags="security python">
+          <div class="project-head">
+            <h3>Port Scanner Lab</h3>
+            <span class="tag">Python · Sockets</span>
+          </div>
+          <p>A learning project that scans my own lab network for open ports and writes a readable report. Built for practice on machines I own.</p>
+          <div class="links"><a href="#">Source code</a></div>
+        </article>
+
+        <article class="project" data-tags="web">
+          <div class="project-head">
+            <h3>Expense Tracker</h3>
+            <span class="tag">React · Chart.js</span>
+          </div>
+          <p>Tracks daily spending by category and shows monthly charts. Works offline and saves data in the browser.</p>
+          <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>No projects in this category yet.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="pills"><li>Python</li><li>JavaScript</li><li>Java</li><li>C</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul class="pills"><li>HTML</li><li>CSS</li><li>React</li><li>Node.js</li><li>PHP</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul class="pills"><li>Git &amp; GitHub</li><li>Linux</li><li>Docker</li><li>VS Code</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Core CS</h3>
+          <ul class="pills"><li>Data structures</li><li>Algorithms</li><li>Databases</li><li>Networking</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <h2>Education and experience</h2>
+      <ol class="timeline">
+        <li>
+          <time>2023 to now</time>
+          <h3>BSc Computer Science, Your University</h3>
+          <p>Coursework: data structures, operating systems, databases, software engineering.</p>
+        </li>
+        <li>
+          <time>2025</time>
+          <h3>Teaching assistant, Intro to Programming</h3>
+          <p>Ran weekly lab sessions for 40 first-year students.</p>
+        </li>
+        <li>
+          <time>2024</time>
+          <h3>Coding club, member and mentor</h3>
+          <p>Organised two hackathons and a Git workshop.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-lead">Have an internship, project or question? Send me a message.</p>
+      <form id="contactForm" class="form" novalidate>
+        <label>Name
+          <input type="text" id="name" name="name" autocomplete="name" required />
+          <small class="error" data-for="name"></small>
+        </label>
+        <label>Email
+          <input type="email" id="email" name="email" autocomplete="email" required />
+          <small class="error" data-for="email"></small>
+        </label>
+        <label>Message
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error" data-for="message"></small>
+        </label>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Your Name</p>
+    <p>
+      <a href="https://github.com/" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" rel="noopener">LinkedIn</a>
+      <a href="mailto:you@example.com">you@example.com</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
