@@ -17,7 +17,7 @@ function applyTheme(theme) {
 let savedTheme = null;
 try { savedTheme = localStorage.getItem("theme"); } catch (e) { /* storage blocked */ }
 applyTheme(
-  savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+  savedTheme || "dark"
 );
 
 themeBtn.addEventListener("click", () => {
