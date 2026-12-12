@@ -279,3 +279,5 @@ img { max-width: 100%; }
 :root[data-theme="dark"] .chip.is-active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 :root[data-theme="dark"] .timeline { border-left-color: var(--accent); }
 :root[data-theme="dark"] .timeline li::before { box-shadow: 0 0 10px var(--accent); }
+
+:root { color-scheme: dark; }

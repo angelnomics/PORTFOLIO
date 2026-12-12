@@ -3,29 +3,6 @@
 /* ---------- Footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();
 
-/* ---------- Theme toggle (remembers choice) ---------- */
-const root = document.documentElement;
-const themeBtn = document.getElementById("themeBtn");
-
-function applyTheme(theme) {
-  root.setAttribute("data-theme", theme);
-  const next = theme === "dark" ? "light" : "dark";
-  themeBtn.textContent = next === "dark" ? "Dark" : "Light";
-  themeBtn.setAttribute("aria-label", `Switch to ${next} mode`);
-}
-
-let savedTheme = null;
-try { savedTheme = localStorage.getItem("theme"); } catch (e) { /* storage blocked */ }
-applyTheme(
-  savedTheme || "dark"
-);
-
-themeBtn.addEventListener("click", () => {
-  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  applyTheme(next);
-  try { localStorage.setItem("theme", next); } catch (e) { /* ignore */ }
-});
-
 /* ---------- Mobile menu ---------- */
 const menuBtn = document.getElementById("menuBtn");
 const nav = document.getElementById("nav");
