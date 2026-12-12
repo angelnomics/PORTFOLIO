@@ -240,3 +240,5 @@ img { max-width: 100%; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.logo img { height: 34px; width: auto; display: block; }
