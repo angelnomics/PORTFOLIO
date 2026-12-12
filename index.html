@@ -86,46 +86,50 @@
       <h2>Projects</h2>
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="chip is-active" data-filter="all">All</button>
-        <button class="chip" data-filter="web">Web</button>
-        <button class="chip" data-filter="python">Python</button>
-        <button class="chip" data-filter="security">Security</button>
+        <button class="chip" data-filter="web">Websites</button>
+        <button class="chip" data-filter="apps">Business apps</button>
       </div>
 
       <div class="project-list" id="projectList">
+
+        <article class="project" data-tags="web apps">
+          <div class="project-head">
+            <h3>FixrHub</h3>
+            <span class="tag">PHP  MySQL  HTML  CSS  JavaScript</span>
+          </div>
+          <p>A home services booking platform for Nairobi, Mombasa and Kisumu. Customers can find and book help for repairs and household jobs. Built in phases, starting with the landing page.</p>
+        </article>
+
+        <article class="project" data-tags="apps">
+          <div class="project-head">
+            <h3>VestaOS</h3>
+            <span class="tag">Property management  M-Pesa  Bulk SMS</span>
+          </div>
+          <p>A mobile-first property management system for the Nairobi real estate market, with M-Pesa payment reconciliation, utility billing and bulk SMS to tenants.</p>
+        </article>
+
+        <article class="project" data-tags="apps">
+          <div class="project-head">
+            <h3>Duka POS</h3>
+            <span class="tag">Web app  Point of sale</span>
+          </div>
+          <p>A point of sale web app for a retail shop selling everyday products, built to ring up sales quickly and keep track of stock.</p>
+        </article>
+
         <article class="project" data-tags="web">
           <div class="project-head">
-            <h3>Campus Marketplace</h3>
-            <span class="tag">HTML · CSS · JavaScript · PHP</span>
+            <h3>FabricHub</h3>
+            <span class="tag">Website  Online marketplace</span>
           </div>
-          <p>A marketplace where students list and buy second-hand books. Includes search, user accounts and an admin panel.</p>
-          <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
-        </article>
-
-        <article class="project" data-tags="python">
-          <div class="project-head">
-            <h3>Study Planner CLI</h3>
-            <span class="tag">Python · SQLite</span>
-          </div>
-          <p>A command-line tool that turns exam dates and topics into a daily revision schedule and tracks progress.</p>
-          <div class="links"><a href="#">Source code</a></div>
-        </article>
-
-        <article class="project" data-tags="security python">
-          <div class="project-head">
-            <h3>Port Scanner Lab</h3>
-            <span class="tag">Python · Sockets</span>
-          </div>
-          <p>A learning project that scans my own lab network for open ports and writes a readable report. Built for practice on machines I own.</p>
-          <div class="links"><a href="#">Source code</a></div>
+          <p>A fabric marketplace website with prices in KES, built for a client under the tagline "Discover. Trade. Create."</p>
         </article>
 
         <article class="project" data-tags="web">
           <div class="project-head">
-            <h3>Expense Tracker</h3>
-            <span class="tag">React · Chart.js</span>
+            <h3>Waridi Home of Fashions</h3>
+            <span class="tag">Client website  WhatsApp ordering</span>
           </div>
-          <p>Tracks daily spending by category and shows monthly charts. Works offline and saves data in the browser.</p>
-          <div class="links"><a href="#">Live demo</a><a href="#">Source code</a></div>
+          <p>A boutique website for a Nairobi fashion and bedding shop, with a product catalogue and ordering through WhatsApp.</p>
         </article>
       </div>
       <p class="empty" id="emptyMsg" hidden>No projects in this category yet.</p>
