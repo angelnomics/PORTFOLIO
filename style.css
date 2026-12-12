@@ -290,3 +290,12 @@ img { max-width: 100%; }
   border-radius: 16px; border: 1px solid var(--accent);
   box-shadow: 0 0 28px rgba(0, 212, 255, 0.25);
 }
+
+/* ---------- Profile photo ---------- */
+.about-side { display: grid; gap: 20px; align-content: start; }
+.photo {
+  width: 100%; max-width: 340px; aspect-ratio: 4 / 5;
+  object-fit: cover; object-position: center top;
+  border-radius: 16px; border: 1px solid var(--accent);
+  box-shadow: 0 0 28px rgba(0, 212, 255, 0.25);
+}
