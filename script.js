@@ -194,7 +194,7 @@ form.addEventListener("submit", (e) => {
   if (!validate()) return;
 
   // No backend yet: open the visitor's email app with the message filled in.
-  const to = "PASTE-YOUR-EMAIL-HERE"; // <- change to your email
+  const to = "nicholasmukabi@gmail.com"; // <- change to your email
   const subject = encodeURIComponent(`Portfolio message from ${form.elements.name.value.trim()}`);
   const body = encodeURIComponent(
     `${form.elements.message.value.trim()}\n\nReply to: ${form.elements.email.value.trim()}`
