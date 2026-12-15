@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="theme-color" content="#060b18" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nicholas Mukabi Ochanda| Web Developer</title>
-  <meta name="description" content="Portfolio of Nicholas Mukabi Ochanda, a web developer building websites and business apps in Kenya." />
+  <title>Nicholas Mukabi Ochanda | Web Developer</title>
+  <meta name="description"
+    content="Portfolio of Nicholas Mukabi Ochanda, a web developer building websites and business apps in Kenya." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="logo-glow.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
@@ -17,11 +21,12 @@
   <meta property="og:image" content="https://nikolaasporfolio.vercel.app/photo.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 </head>
+
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-<a class="logo" href="#home" aria-label="Home"><img src="logo-glow.svg" alt="NMO" /></a>
+    <a class="logo" href="#home" aria-label="Home"><img src="logo-glow.svg" alt="NMO" /></a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" class="nav">
       <a href="#about">About</a>
@@ -39,7 +44,8 @@
         <p class="hero-kicker">Computer Science and Cyber Security student at ICS Technical College</p>
         <h1>I turn messy problems into code that runs.</h1>
         <p class="hero-lead">
-          Hi, I'm NICHOLAS MUKABI OCHANDA. I build websites and business apps for real clients in Kenya, and I am looking for an internship in software development.
+          Hi, I'm NICHOLAS MUKABI OCHANDA. I build websites and business apps for real clients in Kenya, and I am
+          looking for an internship in software development.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">See my projects</a>
@@ -66,15 +72,32 @@
       <h2>About me</h2>
       <div class="about-grid">
         <div class="prose">
-          <p>I'm studying computer science and cyber security at ICS Technical College, and I build websites and business apps, from home services booking to property management and point of sale systems.</p>
-          <p>I enjoy turning everyday business problems into software that people can use, and I'm learning Python alongside my course.</p>
+          <p>I'm studying computer science and cyber security at ICS Technical College, and I build websites and
+            business apps, from a job marketplace to property management and point of sale systems.</p>
+          <p>I enjoy turning everyday business problems into software that people can use, and I'm learning Python
+            alongside my course.</p>
         </div>
-        <div class="about-side"><img class="photo" src="photo.jpg" alt="Photo of Nicholas Mukabi Ochanda" loading="lazy" /><dl class="facts">
-          <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
-          <div><dt>Studying</dt><dd>Diploma in Computer Science and Cyber Security</dd></div>
-          <div><dt>Focus</dt><dd>Web apps, business software, cyber security</dd></div>
-          <div><dt>Status</dt><dd>Open to internships</dd></div>
-        </dl></div>
+        <div class="about-side"><img class="photo" src="photo.jpg" alt="Photo of Nicholas Mukabi Ochanda"
+            loading="lazy" />
+          <dl class="facts">
+            <div>
+              <dt>Based in</dt>
+              <dd>Nairobi, Kenya</dd>
+            </div>
+            <div>
+              <dt>Studying</dt>
+              <dd>Diploma in Computer Science and Cyber Security</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web apps, business software, cyber security</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Open to internships</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
@@ -83,7 +106,7 @@
       <h2>Projects</h2>
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="chip is-active" data-filter="all">All</button>
-        <button class="chip" data-filter="web">Websites</button>
+        <button class="chip" data-filter="web">Management systems</button>
         <button class="chip" data-filter="apps">Business apps</button>
       </div>
 
@@ -92,43 +115,25 @@
         <article class="project" data-tags="web apps">
           <div class="project-head">
             <h3>FixrHub</h3>
-            <span class="tag">PHP  MySQL  HTML  CSS  JavaScript</span>
+            <span class="tag">HTML CSS JavaScript Job marketplace</span>
           </div>
-          <p>A home services booking platform for Nairobi, Mombasa and Kisumu. Customers can find and book help for repairs and household jobs. Built in phases, starting with the landing page.</p>
+          <p>A Kenyan job marketplace connecting people who need work done with people looking for jobs. Clients post
+            casual, skilled, professional and remote jobs, and job seekers apply, message and rate each other. Includes
+            separate client, job seeker and admin dashboards, with prices in KES.</p>
+          <div class="links"><a href="https://fixrhub.vercel.app" target="_blank" rel="noopener">Open FixrHub</a></div>
         </article>
 
         <article class="project" data-tags="apps">
           <div class="project-head">
             <h3>VestaOS</h3>
-            <span class="tag">Property management  M-Pesa  Bulk SMS</span>
+            <span class="tag">Property management M-Pesa Bulk SMS</span>
           </div>
-          <p>A mobile-first property management system for the Nairobi real estate market, with M-Pesa payment reconciliation, utility billing and bulk SMS to tenants.</p>
-          <div class="links"><a href="https://vesta-os-gules.vercel.app" target="_blank" rel="noopener">Open VestaOS</a></div>
+          <p>A mobile-first property management system for the Nairobi real estate market, with M-Pesa payment
+            reconciliation, utility billing and bulk SMS to tenants.</p>
+          <div class="links"><a href="https://vesta-os-gules.vercel.app" target="_blank" rel="noopener">Open VestaOS</a>
+          </div>
         </article>
 
-        <article class="project" data-tags="apps">
-          <div class="project-head">
-            <h3>Duka POS</h3>
-            <span class="tag">Web app  Point of sale</span>
-          </div>
-          <p>A point of sale web app for a retail shop selling everyday products, built to ring up sales quickly and keep track of stock.</p>
-        </article>
-
-        <article class="project" data-tags="web">
-          <div class="project-head">
-            <h3>FabricHub</h3>
-            <span class="tag">Website  Online marketplace</span>
-          </div>
-          <p>A fabric marketplace website with prices in KES, built for a client under the tagline "Discover. Trade. Create."</p>
-        </article>
-
-        <article class="project" data-tags="web">
-          <div class="project-head">
-            <h3>Waridi Home of Fashions</h3>
-            <span class="tag">Client website  WhatsApp ordering</span>
-          </div>
-          <p>A boutique website for a Nairobi fashion and bedding shop, with a product catalogue and ordering through WhatsApp.</p>
-        </article>
       </div>
       <p class="empty" id="emptyMsg" hidden>No projects in this category yet.</p>
     </section>
@@ -139,19 +144,41 @@
       <div class="skills">
         <div class="skill-group">
           <h3>Languages</h3>
-          <ul class="pills"><li>Python</li><li>JavaScript</li><li>Java</li><li>C</li><li>SQL</li></ul>
+          <ul class="pills">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>C</li>
+            <li>SQL</li>
+          </ul>
         </div>
         <div class="skill-group">
           <h3>Web</h3>
-          <ul class="pills"><li>HTML</li><li>CSS</li><li>React</li><li>Node.js</li><li>PHP</li></ul>
+          <ul class="pills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>PHP</li>
+          </ul>
         </div>
         <div class="skill-group">
           <h3>Tools</h3>
-          <ul class="pills"><li>Git &amp; GitHub</li><li>Linux</li><li>Docker</li><li>VS Code</li></ul>
+          <ul class="pills">
+            <li>Git &amp; GitHub</li>
+            <li>Linux</li>
+            <li>Docker</li>
+            <li>VS Code</li>
+          </ul>
         </div>
         <div class="skill-group">
           <h3>Core CS</h3>
-          <ul class="pills"><li>Data structures</li><li>Algorithms</li><li>Databases</li><li>Networking</li></ul>
+          <ul class="pills">
+            <li>Data structures</li>
+            <li>Algorithms</li>
+            <li>Databases</li>
+            <li>Networking</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -161,7 +188,7 @@
       <h2>Education and experience</h2>
       <ol class="timeline">
         <li>
-          <time>2026 to 2027</time>
+          <time>July 2025 to December 2027</time>
           <h3>Diploma in Computer Science and Cyber Security, ICS Technical College</h3>
           <p>Studying computer science and cyber security while building real projects for clients.</p>
         </li>
@@ -207,4 +234,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
