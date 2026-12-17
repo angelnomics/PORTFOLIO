@@ -303,3 +303,55 @@ img { max-width: 100%; }
 /* ---------- Hero without sorter ---------- */
 .hero { grid-template-columns: 1fr; min-height: 80vh; }
 .hero-text { max-width: 780px; }
+
+/* ---------- Dashboard layout ---------- */
+:root { --max: 1200px; }
+
+/* Tighter spacing */
+.section { padding-top: 52px; padding-bottom: 52px; }
+.section > h2 { margin-bottom: 24px; }
+.hero { grid-template-columns: 1.15fr 1fr; min-height: auto; padding-top: 56px; padding-bottom: 40px; gap: 40px; }
+.hero h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); }
+
+/* Terminal card in the hero */
+.terminal {
+  background: #050a14; border: 1px solid var(--accent); border-radius: 14px;
+  box-shadow: 0 0 28px rgba(0, 212, 255, 0.2); overflow: hidden;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 0.95rem;
+}
+.terminal-bar {
+  display: flex; align-items: center; gap: 8px; padding: 10px 14px;
+  background: #0c1630; border-bottom: 1px solid var(--line); color: var(--muted);
+}
+.terminal-bar span { width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; }
+.terminal-bar span:nth-child(2) { background: #ffbd2e; }
+.terminal-bar span:nth-child(3) { background: #27c93f; }
+.terminal-bar b { margin-left: 8px; font-weight: 400; font-size: 0.85rem; }
+.terminal pre { margin: 0; padding: 18px 20px; color: #cfe8ff; line-height: 1.8; white-space: pre-wrap; }
+.terminal .c { color: var(--accent); }
+.terminal .ok { color: #2bff88; }
+.cursor { display: inline-block; width: 9px; height: 1.1em; background: var(--accent); vertical-align: text-bottom; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* About: text left, photo and facts side by side on the right */
+.about-grid { grid-template-columns: 1fr 1.25fr; gap: 32px; align-items: start; }
+.about-side { grid-template-columns: 200px 1fr; align-items: start; gap: 18px; }
+.photo { max-width: 200px; aspect-ratio: 4 / 5; }
+
+/* Projects and skills as cards that fill the width */
+.project-list { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.skills { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+.skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+
+/* Contact: name and email side by side */
+.form { max-width: 760px; grid-template-columns: 1fr 1fr; }
+.form label:nth-of-type(3), .form .btn, .form-status { grid-column: 1 / -1; }
+
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; padding-top: 36px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-side { grid-template-columns: 1fr; }
+  .photo { max-width: 240px; }
+  .form { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
