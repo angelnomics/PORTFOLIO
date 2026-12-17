@@ -299,3 +299,7 @@ img { max-width: 100%; }
   border-radius: 16px; border: 1px solid var(--accent);
   box-shadow: 0 0 28px rgba(0, 212, 255, 0.25);
 }
+
+/* ---------- Hero without sorter ---------- */
+.hero { grid-template-columns: 1fr; min-height: 80vh; }
+.hero-text { max-width: 780px; }
